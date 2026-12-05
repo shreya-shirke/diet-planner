@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weekly Meal Planner</title>
+    <link rel="stylesheet" href="css/weekly.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="index.html" class="logo">Diet<span>Planner.</span></a>
+        <a href="index.html" class="back-link">← Back to Home</a>
+    </header>
+
+    <main class="container">
+
+        <section class="page-heading">
+            <p class="tagline">PLAN YOUR WEEK</p>
+            <h1>Your Weekly <span>Meal Planner</span></h1>
+            <p>Plan your meals for all seven days and build a healthy routine.</p>
+        </section>
+
+        <section class="week-info">
+            <div>
+                <h2>My Weekly Schedule</h2>
+                <p>Organize your meals, one day at a time.</p>
+            </div>
+            <div class="week-badge">7 Days · 4 Meals</div>
+        </section>
+
+        <section class="day-navigation" id="dayNavigation"></section>
+
+        <section class="selected-day">
+            <div class="day-heading">
+                <div>
+                    <p class="tagline">YOUR DAILY PLAN</p>
+                    <h2 id="selectedDayTitle">Monday</h2>
+                </div>
+                <span id="mealCount" class="meal-count">0 Meals Planned</span>
+            </div>
+
+            <div id="mealSections" class="meal-grid"></div>
+        </section>
+
+        <p class="footer-note">
+            Small healthy choices make a big difference.
+        </p>
+
+    </main>
+
+    <script src="js/weekly.js"></script>
+</body>
+</html>

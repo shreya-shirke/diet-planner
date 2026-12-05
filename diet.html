@@ -1,0 +1,101 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Diet Plan | Diet Planner</title>
+    <link rel="stylesheet" href="css/diet.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <a href="index.html" class="logo">✿ Diet Planner.</a>
+        <a href="index.html" class="back-link">← Back to Home</a>
+    </nav>
+
+    <main class="container">
+
+        <section class="page-heading">
+            <span class="tag">YOUR PERSONAL NUTRITION SPACE</span>
+            <h1>My Daily <span>Diet Plan.</span></h1>
+            <p>Plan your meals, organize your day and build healthy eating habits.</p>
+        </section>
+
+        <section class="date-card">
+            <div>
+                <span class="small-label">TODAY'S DATE</span>
+                <h2 id="todayDate"></h2>
+            </div>
+            <div class="date-icon">🥗</div>
+        </section>
+
+        <section class="planner-layout">
+
+            <div class="form-card">
+                <span class="tag">MEAL MANAGER</span>
+                <h2 id="formTitle">Add Your Meal</h2>
+                <p class="subtext">Enter the details of your meal below.</p>
+
+                <form id="mealForm">
+
+                    <label for="mealType">Meal Type</label>
+                    <select id="mealType" required>
+                        <option value="">Select meal</option>
+                        <option value="Breakfast">Breakfast</option>
+                        <option value="Lunch">Lunch</option>
+                        <option value="Evening Snacks">Evening Snacks</option>
+                        <option value="Dinner">Dinner</option>
+                    </select>
+
+                    <label for="foodName">Food Name</label>
+                    <input type="text" id="foodName"
+                        placeholder="Example: Poha, Roti, Rice..." required>
+
+                    <label for="mealTime">Meal Time</label>
+                    <input type="time" id="mealTime" required>
+
+                    <label for="mealNotes">Notes (Optional)</label>
+                    <textarea id="mealNotes"
+                        placeholder="Add any extra details..."></textarea>
+
+                    <button type="submit" class="submit-btn" id="submitBtn">
+                        + Add Meal
+                    </button>
+
+                    <button type="button" class="cancel-btn" id="cancelBtn" hidden>
+                        Cancel Edit
+                    </button>
+
+                </form>
+            </div>
+
+            <div class="meals-area">
+                <div class="meals-heading">
+                    <div>
+                        <span class="tag">YOUR SCHEDULE</span>
+                        <h2>Today's Meals</h2>
+                    </div>
+                    <span class="meal-count" id="mealCount">0 Meals</span>
+                </div>
+
+                <div id="mealList" class="meal-list"></div>
+
+                <div class="empty-message" id="emptyMessage">
+                    <div>🍽️</div>
+                    <h3>No meals added yet</h3>
+                    <p>Start by adding your first meal using the form.</p>
+                </div>
+            </div>
+
+        </section>
+
+        <footer>
+            <p>© 2026 Diet Planner. Plan Better. Eat Better. Live Better.</p>
+        </footer>
+
+    </main>
+
+    <script src="js/diet.js"></script>
+</body>
+</html>

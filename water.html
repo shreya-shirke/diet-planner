@@ -1,0 +1,123 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Water Tracker | Diet Planner</title>
+    <link rel="stylesheet" href="css/water.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <a href="index.html" class="logo">✿ Diet Planner.</a>
+        <a href="index.html" class="back-link">← Back to Home</a>
+    </nav>
+
+    <main class="container">
+
+        <section class="page-heading">
+            <span class="tag">YOUR DAILY HYDRATION</span>
+            <h1>Water <span>Tracker.</span></h1>
+            <p>Stay hydrated, feel refreshed and build a healthy daily habit.</p>
+        </section>
+
+        <section class="tracker-card">
+
+            <div class="tracker-header">
+                <div>
+                    <span class="small-label">TODAY'S PROGRESS</span>
+                    <h2 id="todayDate"></h2>
+                </div>
+                <div class="water-icon">💧</div>
+            </div>
+
+            <div class="progress-area">
+
+                <div class="progress-circle" id="progressCircle">
+                    <div class="circle-content">
+                        <h2 id="percentage">0%</h2>
+                        <span>COMPLETED</span>
+                    </div>
+                </div>
+
+                <div class="progress-details">
+                    <h3 id="glassCount">0 / 8 Glasses</h3>
+                    <p id="progressMessage">Start your hydration journey!</p>
+
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="progressFill"></div>
+                    </div>
+
+                    <p class="remaining" id="remainingText">
+                        8 glasses remaining today
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="tracker-actions">
+                <button id="addWaterBtn" class="add-btn">
+                    + Add 1 Glass
+                </button>
+
+                <button id="removeWaterBtn" class="remove-btn">
+                    − Remove 1 Glass
+                </button>
+            </div>
+
+        </section>
+
+        <section class="goal-card">
+
+            <div>
+                <span class="tag">PERSONAL DAILY TARGET</span>
+                <h2>Set Your Water Goal</h2>
+                <p>Choose how many glasses you want to drink daily.</p>
+            </div>
+
+            <div class="goal-controls">
+                <button id="decreaseGoal">−</button>
+                <span id="goalValue">8</span>
+                <button id="increaseGoal">+</button>
+            </div>
+
+        </section>
+
+        <section class="tips-section">
+            <span class="tag">HYDRATION REMINDER</span>
+            <h2>Little reminders, better habits.</h2>
+
+            <div class="tips-grid">
+
+                <div class="tip-card">
+                    <span>🌅</span>
+                    <h3>Start Your Day</h3>
+                    <p>Begin your morning with a glass of water.</p>
+                </div>
+
+                <div class="tip-card">
+                    <span>🥗</span>
+                    <h3>Stay Consistent</h3>
+                    <p>Make water breaks part of your daily routine.</p>
+                </div>
+
+                <div class="tip-card">
+                    <span>💧</span>
+                    <h3>Listen to Your Body</h3>
+                    <p>Drink water regularly according to your needs.</p>
+                </div>
+
+            </div>
+        </section>
+
+        <footer>
+            © 2026 Diet Planner. Plan Better. Eat Better. Live Better.
+        </footer>
+
+    </main>
+
+    <script src="js/water.js"></script>
+</body>
+</html>

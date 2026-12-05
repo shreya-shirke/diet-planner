@@ -1,0 +1,748 @@
+
+/* =====================================
+   DIET PLANNER
+   PREMIUM FLOATING CARDS DESIGN
+===================================== */
+
+
+/* COLOR VARIABLES */
+
+:root {
+    --navy: #101D2C;
+    --mint: #A9E5CB;
+    --coral: #F6C4A8;
+    --cream: #F5F4EE;
+    --white: #FFFFFF;
+    --text: #172B3A;
+    --muted: #7B8988;
+}
+
+
+/* GLOBAL */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--cream);
+    color: var(--text);
+}
+
+a {
+    text-decoration: none;
+}
+
+
+/* NAVBAR */
+
+.navbar {
+    height: 85px;
+    padding: 0 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: var(--navy);
+}
+
+.logo {
+    color: var(--white);
+    font-family: 'Outfit', sans-serif;
+    font-size: 24px;
+    font-weight: 800;
+}
+
+.logo-mark,
+.logo-dot {
+    color: var(--mint);
+}
+
+.nav-links {
+    display: flex;
+    gap: 32px;
+}
+
+.nav-links a {
+    color: #C2CECA;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links .active {
+    color: var(--mint);
+}
+
+.nav-button {
+    background: var(--mint);
+    color: var(--navy);
+    padding: 13px 21px;
+    border-radius: 30px;
+    font-size: 13px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.nav-button:hover {
+    background: var(--white);
+    transform: translateY(-3px);
+}
+
+.nav-button span {
+    margin-left: 7px;
+}
+
+
+/* HERO */
+
+.hero {
+    background: var(--navy);
+    padding: 65px 8% 100px;
+    min-height: 570px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 65px;
+    border-radius: 0 0 45px 45px;
+    overflow: hidden;
+}
+
+.hero-content {
+    max-width: 540px;
+}
+
+.welcome-tag {
+    color: var(--mint);
+    font-size: 10px;
+    letter-spacing: 2px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 27px;
+}
+
+.live-dot {
+    width: 8px;
+    height: 8px;
+    background: var(--mint);
+    border-radius: 50%;
+}
+
+.hero h1 {
+    font-family: 'Outfit', sans-serif;
+    color: var(--cream);
+    font-size: clamp(45px, 5vw, 67px);
+    line-height: 1.12;
+    font-weight: 700;
+    letter-spacing: -2px;
+}
+
+.hero h1 span {
+    color: var(--mint);
+}
+
+.hero-description {
+    color: #B8C8C4;
+    font-size: 14px;
+    line-height: 1.9;
+    max-width: 450px;
+    margin-top: 22px;
+}
+
+.hero-actions {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin-top: 32px;
+}
+
+.primary-btn {
+    background: var(--mint);
+    color: var(--navy);
+    padding: 15px 23px;
+    border-radius: 30px;
+    font-size: 13px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.primary-btn:hover {
+    background: var(--white);
+    transform: translateY(-4px);
+}
+
+.primary-btn span {
+    margin-left: 12px;
+}
+
+.text-btn {
+    color: var(--cream);
+    font-size: 13px;
+}
+
+.text-btn:hover {
+    color: var(--mint);
+}
+
+.hero-stats {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    margin-top: 55px;
+}
+
+.hero-stats h3 {
+    color: var(--mint);
+    font-family: 'Outfit', sans-serif;
+    font-size: 23px;
+}
+
+.hero-stats p {
+    color: #AEBFBA;
+    font-size: 10px;
+    margin-top: 5px;
+}
+
+.stat-line {
+    width: 1px;
+    height: 35px;
+    background: #53656A;
+}
+
+
+/* HERO VISUAL */
+
+.hero-visual {
+    position: relative;
+    padding: 15px 15px 45px;
+}
+
+.image-decoration {
+    position: absolute;
+    width: 260px;
+    height: 260px;
+    background: var(--mint);
+    opacity: 0.13;
+    border-radius: 50%;
+    top: -50px;
+    right: -40px;
+}
+
+.main-image {
+    position: relative;
+    z-index: 1;
+    overflow: hidden;
+    border-radius: 25px 25px 25px 100px;
+    height: 390px;
+    box-shadow: 0 25px 55px rgba(0,0,0,0.25);
+}
+
+.main-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.6s;
+}
+
+.main-image:hover img {
+    transform: scale(1.06);
+}
+
+
+/* FLOATING CARDS */
+
+.floating-card {
+    position: absolute;
+    z-index: 3;
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    background: rgba(255,255,255,0.94);
+    border: 1px solid rgba(255,255,255,0.7);
+    box-shadow: 0 15px 40px rgba(0,0,0,0.18);
+    backdrop-filter: blur(15px);
+    border-radius: 16px;
+}
+
+.food-card {
+    left: -35px;
+    bottom: 5px;
+    padding: 16px;
+}
+
+.small-icon {
+    width: 43px;
+    height: 43px;
+    border-radius: 12px;
+    display: grid;
+    place-items: center;
+    font-size: 22px;
+}
+
+.mint-icon {
+    background: var(--mint);
+}
+
+.floating-card span {
+    display: block;
+    font-size: 8px;
+    letter-spacing: 1px;
+    color: #7B8988;
+    margin-bottom: 6px;
+}
+
+.floating-card h4 {
+    color: var(--navy);
+    font-size: 12px;
+}
+
+.check-icon {
+    width: 23px;
+    height: 23px;
+    display: grid;
+    place-items: center;
+    background: var(--mint);
+    color: #173C36;
+    border-radius: 50%;
+    font-size: 12px;
+    margin-left: 5px;
+}
+
+.wellness-card {
+    top: 30px;
+    right: -25px;
+    padding: 14px 18px;
+}
+
+.wellness-icon {
+    font-size: 25px;
+}
+
+.round-decoration {
+    position: absolute;
+    right: -20px;
+    bottom: -10px;
+    color: var(--coral);
+    font-size: 65px;
+}
+
+
+/* INTRO SECTION */
+
+.intro-section {
+    padding: 95px 10%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 70px;
+    align-items: center;
+}
+
+.section-label {
+    color: #638B78;
+    font-size: 10px;
+    letter-spacing: 2px;
+    font-weight: 700;
+}
+
+.intro-left h2 {
+    font-family: 'Outfit', sans-serif;
+    font-size: 42px;
+    line-height: 1.3;
+    color: var(--navy);
+    margin-top: 17px;
+}
+
+.intro-left h2 span {
+    color: #638B78;
+}
+
+.intro-right {
+    position: relative;
+    padding: 25px 35px;
+    border-left: 3px solid var(--mint);
+}
+
+.intro-right p {
+    color: #71817C;
+    font-size: 15px;
+    line-height: 2;
+}
+
+.intro-symbol {
+    color: #83B79C;
+    font-size: 35px;
+    display: block;
+    margin-top: 15px;
+}
+
+
+/* PLANNER SECTION */
+
+.planner-section {
+    padding: 75px 8% 100px;
+    background: #EBEEE8;
+    border-radius: 40px 40px 0 0;
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+.section-heading h2 {
+    font-family: 'Outfit', sans-serif;
+    font-size: 36px;
+    color: var(--navy);
+    margin-top: 12px;
+}
+
+.section-heading p {
+    color: var(--muted);
+    font-size: 13px;
+    margin-top: 10px;
+}
+
+.heading-circle {
+    width: 70px;
+    height: 70px;
+    background: var(--mint);
+    color: #173C36;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    font-size: 32px;
+}
+
+
+/* PLANNER GRID */
+
+.planner-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+    align-items: start;
+}
+
+.planner-card {
+    min-height: 310px;
+    padding: 25px 22px;
+    border-radius: 22px;
+    box-shadow: 0 12px 30px rgba(16,29,44,0.06);
+    transition: 0.35s ease;
+    position: relative;
+}
+
+.planner-card:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 22px 40px rgba(16,29,44,0.12);
+}
+
+.diet-card {
+    background: var(--white);
+    margin-top: 0;
+}
+
+.water-card {
+    background: #F6C4A8;
+    margin-top: 35px;
+}
+
+.weekly-card {
+    background: #DCE3F7;
+    margin-top: 0;
+}
+
+.routine-card {
+    background: #D5EBDD;
+    margin-top: 35px;
+}
+
+.card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.card-label {
+    font-size: 9px;
+    letter-spacing: 1px;
+    color: #71817C;
+    font-weight: 700;
+}
+
+.card-arrow {
+    width: 30px;
+    height: 30px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.7);
+    color: var(--navy);
+    transition: 0.3s;
+}
+
+.planner-card:hover .card-arrow {
+    transform: rotate(45deg);
+}
+
+.planner-icon {
+    font-size: 36px;
+    margin-top: 35px;
+    margin-bottom: 18px;
+}
+
+.planner-card h3 {
+    font-family: 'Outfit', sans-serif;
+    font-size: 20px;
+    color: var(--navy);
+    margin-bottom: 10px;
+}
+
+.planner-card p {
+    font-size: 12px;
+    color: #65766F;
+    line-height: 1.8;
+    min-height: 65px;
+}
+
+.planner-card a {
+    display: inline-block;
+    color: var(--navy);
+    font-size: 11px;
+    font-weight: 700;
+    margin-top: 13px;
+}
+
+.planner-card a:hover {
+    text-decoration: underline;
+}
+
+
+/* QUOTE SECTION */
+
+.quote-section {
+    background: var(--navy);
+    color: var(--cream);
+    text-align: center;
+    padding: 85px 20px;
+    position: relative;
+    overflow: hidden;
+}
+
+.quote-symbol {
+    font-family: Georgia, serif;
+    font-size: 75px;
+    color: var(--mint);
+    height: 65px;
+}
+
+.quote-section > span {
+    color: var(--mint);
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.quote-section h2 {
+    font-family: 'Outfit', sans-serif;
+    font-size: clamp(26px, 4vw, 42px);
+    line-height: 1.4;
+    margin-top: 25px;
+}
+
+.quote-section h2 em {
+    color: var(--mint);
+    font-style: normal;
+}
+
+.quote-section p {
+    color: #B8C8C4;
+    font-size: 13px;
+    margin-top: 20px;
+}
+
+.quote-decoration {
+    position: absolute;
+    right: 9%;
+    bottom: 15px;
+    font-size: 100px;
+    color: rgba(169,229,203,0.12);
+}
+
+
+/* FOOTER */
+
+footer {
+    background: var(--navy);
+    padding: 40px 8% 25px;
+}
+
+.footer-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 30px;
+}
+
+.footer-logo {
+    color: var(--mint);
+    font-family: 'Outfit', sans-serif;
+    font-size: 23px;
+    font-weight: 800;
+}
+
+.footer-top p {
+    color: #B8C8C4;
+    font-size: 12px;
+}
+
+.footer-bottom {
+    border-top: 1px solid #344650;
+    padding-top: 20px;
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    color: #879B98;
+    font-size: 11px;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 1050px) {
+
+    .hero {
+        gap: 35px;
+    }
+
+    .planner-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .water-card,
+    .routine-card {
+        margin-top: 0;
+    }
+
+}
+
+@media (max-width: 750px) {
+
+    .navbar {
+        height: auto;
+        padding: 20px 5%;
+        flex-wrap: wrap;
+        gap: 17px;
+    }
+
+    .nav-links {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        gap: 18px;
+        flex-wrap: wrap;
+    }
+
+    .nav-links a {
+        font-size: 11px;
+    }
+
+    .logo {
+        font-size: 21px;
+    }
+
+    .nav-button {
+        padding: 10px 14px;
+        font-size: 11px;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+        padding: 55px 7% 85px;
+    }
+
+    .hero h1 {
+        font-size: 48px;
+    }
+
+    .hero-visual {
+        margin: 15px 10px 0;
+    }
+
+    .main-image {
+        height: 320px;
+    }
+
+    .food-card {
+        left: -15px;
+    }
+
+    .wellness-card {
+        right: -12px;
+    }
+
+    .intro-section {
+        grid-template-columns: 1fr;
+        gap: 25px;
+        padding: 65px 8%;
+    }
+
+    .intro-left h2 {
+        font-size: 34px;
+    }
+
+    .planner-section {
+        padding: 60px 6%;
+    }
+
+    .section-heading h2 {
+        font-size: 28px;
+    }
+
+    .planner-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .planner-card {
+        min-height: 270px;
+    }
+
+    .heading-circle {
+        width: 50px;
+        height: 50px;
+    }
+
+    .footer-top,
+    .footer-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+}
+
+@media (max-width: 380px) {
+
+    .hero-stats {
+        gap: 12px;
+    }
+
+    .hero h1 {
+        font-size: 41px;
+    }
+
+    .floating-card h4 {
+        font-size: 10px;
+    }
+
+    .food-card {
+        padding: 10px;
+    }
+
+}

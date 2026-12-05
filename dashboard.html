@@ -1,0 +1,181 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Health Dashboard</title>
+    <link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body>
+
+<header class="navbar">
+    <a href="index.html" class="logo">Diet<span>Planner.</span></a>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="diet.html">Diet Plan</a>
+        <a href="water.html">Water</a>
+        <a href="weekly.html">Weekly Plan</a>
+        <a href="routine.html">Routine</a>
+    </nav>
+</header>
+
+<main class="container">
+
+    <section class="welcome-section">
+        <div>
+            <p class="tagline">YOUR PERSONAL WELLNESS SPACE</p>
+            <h1>My Health <span>Dashboard</span></h1>
+            <p>Keep track of your meals, hydration and daily activities.</p>
+        </div>
+
+        <div class="date-card">
+            <span>📅</span>
+            <div>
+                <strong id="currentDate">Today</strong>
+                <p>Your daily overview</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="summary-grid">
+
+        <div class="summary-card mint-card">
+            <div class="card-icon">🍽️</div>
+            <p>Daily Diet Entries</p>
+            <h2 id="dailyMealCount">0</h2>
+            <span>Meals saved in Daily Diet Plan</span>
+        </div>
+
+        <div class="summary-card coral-card">
+            <div class="card-icon">💧</div>
+            <p>Water Progress</p>
+            <h2 id="waterProgress">0 / 8</h2>
+            <span id="waterPercentage">0% of your daily goal</span>
+        </div>
+
+        <div class="summary-card lavender-card">
+            <div class="card-icon">📅</div>
+            <p>Today's Weekly Meals</p>
+            <h2 id="weeklyMealCount">0</h2>
+            <span>Meals planned for today</span>
+        </div>
+
+        <div class="summary-card cream-card">
+            <div class="card-icon">⏰</div>
+            <p>Daily Activities</p>
+            <h2 id="activityCount">0</h2>
+            <span>Activities in your routine</span>
+        </div>
+
+    </section>
+
+    <section class="dashboard-grid">
+
+        <div class="dashboard-card">
+            <div class="section-heading">
+                <div>
+                    <p class="tagline">MEAL OVERVIEW</p>
+                    <h2>Today's Weekly Meals</h2>
+                </div>
+                <a href="weekly.html">View Plan →</a>
+            </div>
+
+            <div id="weeklyMealList" class="list-container"></div>
+        </div>
+
+        <div class="dashboard-card">
+            <div class="section-heading">
+                <div>
+                    <p class="tagline">STAY HYDRATED</p>
+                    <h2>Water Tracker</h2>
+                </div>
+                <a href="water.html">Track Water →</a>
+            </div>
+
+            <div class="water-content">
+                <div class="water-circle" id="waterCircle">
+                    <div>
+                        <strong id="waterCirclePercent">0%</strong>
+                        <span>Completed</span>
+                    </div>
+                </div>
+
+                <p id="waterMessage">Start tracking your water intake.</p>
+
+                <a href="water.html" class="action-button">Open Water Tracker</a>
+            </div>
+        </div>
+
+        <div class="dashboard-card">
+            <div class="section-heading">
+                <div>
+                    <p class="tagline">YOUR SCHEDULE</p>
+                    <h2>Daily Activities</h2>
+                </div>
+                <a href="routine.html">View Routine →</a>
+            </div>
+
+            <div id="routinePreview" class="list-container"></div>
+        </div>
+
+        <div class="dashboard-card">
+            <div class="section-heading">
+                <div>
+                    <p class="tagline">QUICK ACCESS</p>
+                    <h2>My Planner Tools</h2>
+                </div>
+            </div>
+
+            <div class="quick-links">
+                <a href="diet.html">
+                    <span>🍽️</span>
+                    <div>
+                        <strong>Daily Diet Plan</strong>
+                        <p>Manage your meals</p>
+                    </div>
+                    <b>→</b>
+                </a>
+
+                <a href="water.html">
+                    <span>💧</span>
+                    <div>
+                        <strong>Water Tracker</strong>
+                        <p>Track your hydration</p>
+                    </div>
+                    <b>→</b>
+                </a>
+
+                <a href="weekly.html">
+                    <span>📅</span>
+                    <div>
+                        <strong>Weekly Planner</strong>
+                        <p>Plan your weekly meals</p>
+                    </div>
+                    <b>→</b>
+                </a>
+
+                <a href="routine.html">
+                    <span>⏰</span>
+                    <div>
+                        <strong>Daily Routine</strong>
+                        <p>Organize your activities</p>
+                    </div>
+                    <b>→</b>
+                </a>
+            </div>
+        </div>
+
+    </section>
+
+    <footer>
+        <p>Eat Healthy. Stay Hydrated. Live Better. 🌿</p>
+        <a href="index.html">Back to Home</a>
+    </footer>
+
+</main>
+
+<script src="js/dashboard.js"></script>
+</body>
+</html>

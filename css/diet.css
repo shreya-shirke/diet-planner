@@ -1,0 +1,346 @@
+
+:root {
+    --navy: #101D2C;
+    --mint: #A9E5CB;
+    --coral: #F6C4A8;
+    --cream: #F5F4EE;
+    --white: #FFFFFF;
+    --text: #172B3A;
+    --muted: #7B8988;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'DM Sans', Arial, sans-serif;
+    background: var(--cream);
+    color: var(--text);
+}
+
+.navbar {
+    background: var(--navy);
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: var(--mint);
+    font-size: 23px;
+    font-weight: 800;
+    text-decoration: none;
+}
+
+.back-link {
+    color: var(--white);
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.back-link:hover {
+    color: var(--mint);
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 55px 7%;
+}
+
+.page-heading {
+    margin-bottom: 35px;
+}
+
+.tag {
+    color: #638B78;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.page-heading h1 {
+    font-size: clamp(35px, 5vw, 52px);
+    font-weight: 800;
+    color: var(--navy);
+    margin: 13px 0;
+}
+
+.page-heading h1 span {
+    color: #638B78;
+}
+
+.page-heading p,
+.subtext {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.date-card {
+    background: var(--navy);
+    color: var(--white);
+    border-radius: 20px;
+    padding: 25px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 35px;
+}
+
+.small-label {
+    color: var(--mint);
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.date-card h2 {
+    margin-top: 9px;
+    font-size: 22px;
+}
+
+.date-icon {
+    font-size: 42px;
+}
+
+.planner-layout {
+    display: grid;
+    grid-template-columns: 0.85fr 1.4fr;
+    gap: 28px;
+    align-items: start;
+}
+
+.form-card,
+.meal-list,
+.empty-message {
+    background: var(--white);
+    border-radius: 20px;
+    padding: 28px;
+    box-shadow: 0 12px 35px rgba(16, 29, 44, 0.06);
+}
+
+.form-card h2,
+.meals-heading h2 {
+    color: var(--navy);
+    font-size: 25px;
+    margin: 10px 0;
+}
+
+.subtext {
+    margin-bottom: 22px;
+}
+
+form label {
+    display: block;
+    font-size: 12px;
+    font-weight: 700;
+    margin: 17px 0 8px;
+}
+
+form input,
+form select,
+form textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #E1E7E2;
+    border-radius: 10px;
+    background: #FAFBF8;
+    color: var(--text);
+    font: inherit;
+    font-size: 13px;
+    outline: none;
+}
+
+form input:focus,
+form select:focus,
+form textarea:focus {
+    border-color: #83B79C;
+}
+
+form textarea {
+    min-height: 85px;
+    resize: vertical;
+}
+
+.submit-btn,
+.cancel-btn {
+    width: 100%;
+    padding: 14px;
+    margin-top: 20px;
+    border: none;
+    border-radius: 30px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.submit-btn {
+    background: var(--navy);
+    color: var(--mint);
+}
+
+.submit-btn:hover {
+    background: #20394C;
+}
+
+.cancel-btn {
+    background: var(--coral);
+    color: var(--navy);
+    margin-top: 10px;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+.meals-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.meal-count {
+    background: var(--mint);
+    color: var(--navy);
+    border-radius: 20px;
+    padding: 9px 14px;
+    font-size: 12px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.meal-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.meal-item {
+    padding: 18px;
+    border: 1px solid #E8EDE8;
+    border-radius: 14px;
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    align-items: center;
+}
+
+.meal-info {
+    min-width: 0;
+}
+
+.meal-type {
+    color: #638B78;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.meal-info h3 {
+    color: var(--navy);
+    font-size: 17px;
+    margin: 7px 0;
+    overflow-wrap: anywhere;
+}
+
+.meal-info p {
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+
+.meal-time {
+    color: var(--navy);
+    font-size: 12px;
+    font-weight: 700;
+    margin-top: 7px;
+}
+
+.meal-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    flex-shrink: 0;
+}
+
+.meal-actions button {
+    border: none;
+    padding: 8px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.edit-btn {
+    background: var(--mint);
+    color: var(--navy);
+}
+
+.delete-btn {
+    background: #FCE4D9;
+    color: #87452E;
+}
+
+.empty-message {
+    text-align: center;
+    margin-top: 15px;
+}
+
+.empty-message div {
+    font-size: 42px;
+}
+
+.empty-message h3 {
+    margin: 12px 0;
+    color: var(--navy);
+}
+
+.empty-message p {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+footer {
+    text-align: center;
+    padding: 35px 10px 10px;
+    color: var(--muted);
+    font-size: 12px;
+}
+
+@media (max-width: 850px) {
+    .planner-layout {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 500px) {
+    .navbar {
+        padding: 18px 5%;
+    }
+
+    .logo {
+        font-size: 19px;
+    }
+
+    .container {
+        padding: 40px 5%;
+    }
+
+    .form-card,
+    .meal-list,
+    .empty-message {
+        padding: 20px;
+    }
+
+    .meals-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}

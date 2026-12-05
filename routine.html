@@ -1,0 +1,101 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Routine Planner</title>
+    <link rel="stylesheet" href="css/routine.css">
+</head>
+<body>
+
+<header class="navbar">
+    <a href="index.html" class="logo">Diet<span>Planner.</span></a>
+    <a href="index.html" class="back-link">← Back to Home</a>
+</header>
+
+<main class="container">
+
+    <section class="page-heading">
+        <p class="tagline">BUILD BETTER HABITS</p>
+        <h1>My Daily <span>Routine</span></h1>
+        <p>Plan your day, manage your activities and stay consistent.</p>
+    </section>
+
+    <section class="routine-banner">
+        <div>
+            <p>YOUR DAY, YOUR WAY</p>
+            <h2>Make Every Hour Count.</h2>
+            <span>Create a daily schedule that works for you.</span>
+        </div>
+        <div class="banner-icon">☀️</div>
+    </section>
+
+    <section class="routine-form-section">
+        <h2>Add Your Activity</h2>
+        <p class="section-description">Enter an activity and choose its time.</p>
+
+        <form id="routineForm">
+            <div class="form-grid">
+
+                <div class="form-group">
+                    <label for="activity">Activity Name</label>
+                    <input type="text" id="activity"
+                           placeholder="e.g. Morning Exercise" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="category">Category</label>
+                    <select id="category" required>
+                        <option value="">Select Category</option>
+                        <option value="Health">Health</option>
+                        <option value="Food">Food</option>
+                        <option value="Study">Study</option>
+                        <option value="Work">Work</option>
+                        <option value="Personal">Personal</option>
+                        <option value="Rest">Rest</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="time">Activity Time</label>
+                    <input type="time" id="time" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="duration">Duration (Minutes)</label>
+                    <input type="number" id="duration"
+                           placeholder="e.g. 30" min="1" required>
+                </div>
+
+            </div>
+
+            <div class="form-group">
+                <label for="description">Description (Optional)</label>
+                <textarea id="description"
+                          placeholder="Write a short note about this activity"></textarea>
+            </div>
+
+            <button type="submit" id="submitBtn">+ Add Activity</button>
+        </form>
+    </section>
+
+    <section class="schedule-section">
+        <div class="schedule-heading">
+            <div>
+                <p class="tagline">YOUR DAILY SCHEDULE</p>
+                <h2>Today's Activities</h2>
+            </div>
+            <span id="activityCount">0 Activities</span>
+        </div>
+
+        <div id="routineList"></div>
+    </section>
+
+    <p class="footer-note">A well-planned day creates a better tomorrow.</p>
+
+</main>
+
+<script src="js/routine.js"></script>
+</body>
+</html>

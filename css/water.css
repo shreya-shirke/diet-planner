@@ -1,0 +1,358 @@
+
+:root {
+    --navy: #101D2C;
+    --mint: #A9E5CB;
+    --coral: #F6C4A8;
+    --cream: #F5F4EE;
+    --white: #FFFFFF;
+    --text: #172B3A;
+    --muted: #7B8988;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'DM Sans', Arial, sans-serif;
+    background: var(--cream);
+    color: var(--text);
+}
+
+.navbar {
+    background: var(--navy);
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: var(--mint);
+    font-size: 23px;
+    font-weight: 800;
+    text-decoration: none;
+}
+
+.back-link {
+    color: var(--white);
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.back-link:hover {
+    color: var(--mint);
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 55px 7%;
+}
+
+.page-heading {
+    margin-bottom: 35px;
+}
+
+.tag {
+    color: #638B78;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.page-heading h1 {
+    font-size: clamp(38px, 5vw, 52px);
+    color: var(--navy);
+    margin: 13px 0;
+}
+
+.page-heading h1 span {
+    color: #638B78;
+}
+
+.page-heading p,
+.goal-card p {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.tracker-card {
+    background: var(--navy);
+    color: var(--white);
+    border-radius: 25px;
+    padding: 35px;
+    box-shadow: 0 20px 45px rgba(16,29,44,0.12);
+}
+
+.tracker-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.small-label {
+    color: var(--mint);
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.tracker-header h2 {
+    font-size: 23px;
+    margin-top: 9px;
+}
+
+.water-icon {
+    font-size: 40px;
+}
+
+.progress-area {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 65px;
+    padding: 45px 10px;
+}
+
+.progress-circle {
+    width: 190px;
+    height: 190px;
+    border-radius: 50%;
+    background: conic-gradient(
+        var(--mint) 0deg,
+        var(--mint) 0deg,
+        #43515D 0deg
+    );
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+    position: relative;
+}
+
+.progress-circle::before {
+    content: "";
+    position: absolute;
+    width: 155px;
+    height: 155px;
+    background: var(--navy);
+    border-radius: 50%;
+}
+
+.circle-content {
+    position: relative;
+    text-align: center;
+}
+
+.circle-content h2 {
+    font-size: 37px;
+    color: var(--mint);
+}
+
+.circle-content span {
+    font-size: 9px;
+    letter-spacing: 1px;
+    color: #B8C8C4;
+}
+
+.progress-details {
+    max-width: 340px;
+    width: 100%;
+}
+
+.progress-details h3 {
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+.progress-details p {
+    color: #B8C8C4;
+    font-size: 13px;
+}
+
+.progress-bar {
+    height: 10px;
+    background: #43515D;
+    border-radius: 20px;
+    overflow: hidden;
+    margin: 22px 0 12px;
+}
+
+.progress-fill {
+    height: 100%;
+    width: 0%;
+    background: var(--mint);
+    border-radius: 20px;
+    transition: width 0.4s ease;
+}
+
+.progress-details .remaining {
+    color: var(--mint);
+    font-size: 12px;
+}
+
+.tracker-actions {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.tracker-actions button {
+    border: none;
+    padding: 14px 25px;
+    border-radius: 30px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.add-btn {
+    background: var(--mint);
+    color: var(--navy);
+}
+
+.add-btn:hover {
+    background: var(--white);
+    transform: translateY(-3px);
+}
+
+.remove-btn {
+    background: var(--coral);
+    color: var(--navy);
+}
+
+.remove-btn:hover {
+    background: var(--white);
+    transform: translateY(-3px);
+}
+
+.goal-card {
+    margin-top: 30px;
+    background: var(--white);
+    padding: 28px;
+    border-radius: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    box-shadow: 0 10px 30px rgba(16,29,44,0.05);
+}
+
+.goal-card h2 {
+    color: var(--navy);
+    font-size: 23px;
+    margin: 9px 0;
+}
+
+.goal-controls {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.goal-controls button {
+    width: 40px;
+    height: 40px;
+    border: none;
+    border-radius: 50%;
+    background: var(--mint);
+    color: var(--navy);
+    font-size: 22px;
+    cursor: pointer;
+}
+
+.goal-controls span {
+    font-size: 25px;
+    font-weight: 800;
+    color: var(--navy);
+    min-width: 20px;
+    text-align: center;
+}
+
+.tips-section {
+    margin-top: 65px;
+}
+
+.tips-section h2 {
+    color: var(--navy);
+    font-size: 27px;
+    margin: 12px 0 25px;
+}
+
+.tips-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.tip-card {
+    background: var(--white);
+    padding: 25px;
+    border-radius: 18px;
+    box-shadow: 0 10px 25px rgba(16,29,44,0.04);
+}
+
+.tip-card span {
+    font-size: 30px;
+}
+
+.tip-card h3 {
+    color: var(--navy);
+    font-size: 17px;
+    margin: 15px 0 9px;
+}
+
+.tip-card p {
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+footer {
+    text-align: center;
+    padding: 45px 10px 10px;
+    color: var(--muted);
+    font-size: 12px;
+}
+
+@media (max-width: 700px) {
+    .container {
+        padding: 40px 5%;
+    }
+
+    .progress-area {
+        flex-direction: column;
+        gap: 30px;
+        text-align: center;
+    }
+
+    .goal-card {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .tips-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .tracker-card {
+        padding: 25px 18px;
+    }
+
+    .progress-circle {
+        width: 165px;
+        height: 165px;
+    }
+
+    .progress-circle::before {
+        width: 135px;
+        height: 135px;
+    }
+
+    .navbar {
+        padding: 18px 5%;
+    }
+}
